@@ -5,6 +5,9 @@
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-339933.svg?logo=node.js&logoColor=white)](package.json)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6.svg?logo=typescript&logoColor=white)](tsconfig.base.json)
 [![JLCEDA Pro](https://img.shields.io/badge/JLCEDA%20Pro-CLI%20%26%20.eprj3-orange.svg)](#三-运行引擎模式与供应链数据源可观测性)
+[![Bilibili Demo](https://img.shields.io/badge/Bilibili-1080p%20Demo-FB7299.svg?logo=bilibili&logoColor=white)](https://b23.tv/gZisx6F)
+
+🎬 **1080p 演示视频（Bilibili）**：[省掉110块SMT换料费！嘉立创EDA AI自动降本+DRC自愈闭环工具 jlc-smt-loop](https://b23.tv/gZisx6F)
 
 **面向嘉立创EDA CLI 与 `.eprj3` 的 SMT 实时供应链寻优、打样综合降本与有界 DRC 自愈闭环引擎（v0.2.0）**
 
