@@ -1,0 +1,35 @@
+{
+  "docType": "PROJECT",
+  "version": "4.1",
+  "meta": {
+    "projectName": "case-2-smt-cost-down",
+    "createdAt": 1767000000000,
+    "updatedAt": 1767000000000,
+    "generator": "jlc-smt-loop"
+  },
+  "documents": {
+    "schematics": [
+      {
+        "id": "19d31b6873578300",
+        "title": "Sheet1",
+        "path": "sch/Main/Sheet1.esch2",
+        "configPath": "sch/Main/Main.ecfg",
+        "variantPath": "sch/Main/Main.evar"
+      }
+    ],
+    "pcbs": [
+      {
+        "id": "5f21bda22d63b6d6",
+        "title": "MainBoard",
+        "path": "pcb/MainBoard.epcb2"
+      }
+    ],
+    "panels": []
+  },
+  "designRules": {
+    "minClearanceMil": 6,
+    "minTrackWidthMil": 6,
+    "minEdgeClearanceMil": 10,
+    "silkClearanceMil": 2
+  }
+}

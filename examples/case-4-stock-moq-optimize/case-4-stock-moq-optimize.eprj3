@@ -1,0 +1,102 @@
+{
+  "docType": "PROJECT",
+  "version": "4.1",
+  "meta": {
+    "projectName": "case-4-stock-moq-optimize",
+    "createdAt": 1767000000000,
+    "updatedAt": 1767000000000,
+    "generator": "jlc-smt-loop"
+  },
+  "documents": {
+    "schematics": [
+      {
+        "id": "d1010021f3ef29aa",
+        "title": "Sheet1",
+        "path": "sch/Main/Sheet1.esch2",
+        "configPath": "sch/Main/Main.ecfg",
+        "variantPath": "sch/Main/Main.evar"
+      }
+    ],
+    "pcbs": [
+      {
+        "id": "69b6aa97b7f07cd5",
+        "title": "MainBoard",
+        "path": "pcb/MainBoard.epcb2"
+      }
+    ],
+    "panels": []
+  },
+  "designRules": {
+    "minClearanceMil": 6,
+    "minTrackWidthMil": 6,
+    "minEdgeClearanceMil": 10,
+    "silkClearanceMil": 2
+  },
+  "supplyHints": {
+    "C980401": {
+      "libraryType": "extended",
+      "stock": 0,
+      "moq": 20,
+      "stepQty": 20,
+      "attritionQty": 5,
+      "priceTiers": [
+        {
+          "minQty": 1,
+          "unitPriceCny": 0.04
+        }
+      ],
+      "mfrPart": "OBSOLETE-C0603-100N",
+      "package": "0603"
+    },
+    "C980402": {
+      "libraryType": "extended",
+      "stock": 8500,
+      "moq": 50,
+      "stepQty": 50,
+      "attritionQty": 0,
+      "priceTiers": [
+        {
+          "minQty": 1,
+          "maxQty": 99,
+          "unitPriceCny": 0.48
+        },
+        {
+          "minQty": 100,
+          "unitPriceCny": 0.35
+        }
+      ],
+      "mfrPart": "LM1117-3.3-HIGHMOQ",
+      "package": "SOT-223"
+    },
+    "C980403": {
+      "libraryType": "extended",
+      "stock": 42000,
+      "moq": 100,
+      "stepQty": 100,
+      "attritionQty": 5,
+      "priceTiers": [
+        {
+          "minQty": 1,
+          "unitPriceCny": 0.02
+        }
+      ],
+      "mfrPart": "RC0603-10K-MOQ100",
+      "package": "0603"
+    },
+    "C980404": {
+      "libraryType": "extended",
+      "stock": 15000,
+      "moq": 20,
+      "stepQty": 10,
+      "attritionQty": 0,
+      "priceTiers": [
+        {
+          "minQty": 1,
+          "unitPriceCny": 0.28
+        }
+      ],
+      "mfrPart": "AO3400-EXT-SOT23",
+      "package": "SOT-23"
+    }
+  }
+}

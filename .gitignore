@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+artifacts/
+jlc-smt-loop-out/
+.jlc-smt-cache.json
+.tmp/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+{
+  "name": "@jlc-smt-loop/cli",
+  "version": "0.2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "jlc-smt-loop": "./dist/index.js"
+  },
+  "dependencies": {
+    "@jlc-smt-loop/core": "0.2.0",
+    "@jlc-smt-loop/checker": "0.2.0",
+    "@jlc-smt-loop/compressor": "0.2.0",
+    "@jlc-smt-loop/loop": "0.2.0",
+    "@jlc-smt-loop/reporter": "0.2.0",
+    "commander": "^12.1.0"
+  },
+  "scripts": {
+    "build": "tsc -b"
+  }
+}

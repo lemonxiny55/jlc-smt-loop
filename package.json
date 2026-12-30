@@ -1,0 +1,29 @@
+{
+  "name": "jlc-smt-loop",
+  "version": "0.2.0",
+  "description": "面向嘉立创EDA CLI 与 .eprj3 的 SMT 降本优化与有界 DRC 自愈闭环引擎",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "bin": {
+    "jlc-smt-loop": "./packages/cli/dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -b packages/core packages/checker packages/compressor packages/loop packages/reporter packages/mcp packages/cli",
+    "typecheck": "tsc -b --noEmit packages/core packages/checker packages/compressor packages/loop packages/reporter packages/mcp packages/cli",
+    "test": "vitest run",
+    "verify": "npm run build && tsx scripts/verify.ts",
+    "clean": "node -e \"import('node:fs').then(fs=>{for(const p of ['packages/core/dist','packages/checker/dist','packages/compressor/dist','packages/loop/dist','packages/reporter/dist','packages/mcp/dist','packages/cli/dist','artifacts/verify']){fs.rmSync(p,{recursive:true,force:true});}})\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

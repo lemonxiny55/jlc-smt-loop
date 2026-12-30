@@ -1,0 +1,28 @@
+{
+  "name": "@jlc-smt-loop/mcp",
+  "version": "0.2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "jlc-smt-loop-mcp": "./dist/server.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@jlc-smt-loop/core": "0.2.0",
+    "@jlc-smt-loop/checker": "0.2.0",
+    "@jlc-smt-loop/compressor": "0.2.0",
+    "@jlc-smt-loop/loop": "0.2.0",
+    "@jlc-smt-loop/reporter": "0.2.0",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "scripts": {
+    "build": "tsc -b"
+  }
+}
